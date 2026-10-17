@@ -1,67 +1,76 @@
 # Platformer
 
-This is my GameMaker project: a small space-themed platformer built around movement, exploration, and a lot of trial-and-error level design. I wanted to make something that felt like a retro sci-fi adventure, with planets, hazards, power-ups, and a playable progression from title screen to finish.
+Platformer is a space-themed GameMaker game about crossing a hazardous planetary route. Run, jump, climb, and use power-ups to reach the end while avoiding enemies and other dangers.
 
 ## Overview
 
-The game follows a simple idea: move through the level, avoid danger, keep momentum, and reach the objective. The project includes:
+The project includes a playable game flow with:
 
-- side-scrolling platform movement with jumping and basic physics
-- sprinting with stamina management
-- ladder climbing and environmental interaction
-- enemies, hazards, and player death/respawn flow
-- checkpoint progression
-- power-ups for speed, shields, and jump strength
-- multiple rooms for title, story, instructions, gameplay, win, and lose states
+- title, story, and instructions screens
+- a platforming level with enemies, hazards, ladders, and moving environments
+- stamina-based sprinting and collectible power-ups
+- lives, checkpoints, and respawning
+- win and lose screens
+- background music with an in-game mute button
 
 ## Gameplay
 
-You play as a small explorer moving through a space-themed level filled with obstacles and hazards. The goal is to survive the route, make use of platforms and power-ups, and finish the stage without getting trapped or stuck.
+Guide the explorer through the level, using platforms and ladders to navigate around hazards. Collect power-ups, activate them when useful, and make it to the objective. Checkpoints update where you return after taking damage.
 
-### Controls
+### Core mechanics
 
-- Left / Right Arrow: Move
-- Up / Down Arrow: Climb and move through ladders
+- Sprinting uses stamina, which recharges while you are not sprinting.
+- A shield grants temporary protection, a jump boost increases jump strength, and a speed boost increases movement speed.
+- Touching an enemy or falling out of the level costs a life.
+- Checkpoints set the player's respawn position.
+- Losing all lives sends the player to the lose screen.
+
+## Controls
+
+- Left / Right Arrow Keys: Move
+- Up / Down Arrow Keys: Climb ladders
 - Space: Jump
-- Shift: Sprint when stamina allows
-- M: Mute audio (if enabled in the project UI)
+- Shift: Sprint while stamina allows
+- X: Activate a collected jump power-up
+- Z: Activate a collected shield power-up
+- C: Activate a collected speed power-up
+- Mouse Click: Use the on-screen mute button
 
 ## Features
 
-- custom player movement and collision handling
-- stamina-based sprinting with recharge logic
-- ladder climbing behavior and platform interaction
-- conveyor-style platform support
-- collectible power-ups that impact movement
-- lives, respawn, and checkpoint-based progression
-- win/lose screens and room flow
-- a space-driven visual style with planets, stars, and sci-fi objects
+- Space-themed environments with planets, stars, and sci-fi objects
+- Custom platform movement, jumping, and ladder climbing
+- Stamina-based sprinting
+- Conveyor platforms and environmental hazards
+- Collectible shield, jump, and speed power-ups
+- Checkpoint-based respawning and a life system
+- Title, story, instructions, win, and lose screens
+- Background music with an on-screen mute control
 
-## Project Structure
+## Project structure
 
 - `Platformer.yyp` — GameMaker project file
-- `rooms/` — all room layouts and game flow screens
-- `objects/` — player, enemies, pickups, level logic, and UI elements
-- `sprites/` — character, hazard, planet, and environment art
-- `sounds/` — audio assets used in the game
-- `scripts/` — reusable logic and movement helpers
-- `fonts/` — custom text styling
+- `objects/` — player, enemies, hazards, power-ups, and game logic
+- `rooms/` — title, story, instructions, gameplay, win, and lose screens
+- `sprites/` — characters, planets, hazards, platforms, and interface art
+- `sounds/` — music and audio assets
+- `scripts/` — reusable game logic
+- `fonts/` — custom font resources
 - `options/` — project configuration and platform settings
 
-## Requirements
+## How to run
 
-- GameMaker Studio 2 / GameMaker 2024.14 or a compatible version
-- a machine capable of opening and running GameMaker projects
-
-## How to Run
-
-1. Open `Platformer.yyp` in GameMaker.
-2. Make sure the project loads without missing assets.
-3. Press Run / F5 to launch the game.
+1. Open `Platformer.yyp` in GameMaker (the project was saved with GameMaker 2024.14).
+2. Wait for the project assets to load.
+3. Press Run or F5 to launch the game.
 
 ## Notes
 
-This project is one of my own attempts at building a complete little game from scratch in GameMaker. I focused on making the movement feel decent, adding a visual theme, and getting the game loop working from start to finish. It is still a personal project, and it is best treated like a prototype/learning build that I can keep improving.
+This is a personal GameMaker project focused on a complete platforming loop, movement mechanics, and a retro sci-fi setting. It is designed for desktop play.
+
+## Credits
+
+The project brings together its GameMaker object logic, room layouts, sprites, and audio to create the game's space-themed platforming experience.
 
 ## License
 
